@@ -15,7 +15,7 @@ You can select chunks by pressing right click.
 With this Node you can eddit the size and number of the terrain chunks.
 
 ## Biome Editor:
-This Node will allow you to create and modify biomes. Each biome starts with a height of 0 which means that they will have a flat shape, even if you change the primitive.
+This Node allows you to create and modify biomes. Each biome starts with a height of 0 which means that they will have a flat shape, even if you change the primitive.
 
 The initial biome for all the chunks is the "Default" biome.
 
@@ -31,10 +31,10 @@ You can select a chunk with the right click. You will see that a chunk is select
 Once you have selected a chunk, you can change their biome in this menu.
 
 ## Texture Editor:
-In this Node you will be able to change the color of the predefined Textures.
+In this Node you are able to change the color of the predefined Textures.
 
 ## Layer Editor
-In this node you will be able to modify the texture of the terrain.
+In this node you are able to modify the texture of the terrain.
 
 Each layer has a predefined texture assigned, you can change it.
 You can also Add more than one layer and define their range of action from 0 to 1.
